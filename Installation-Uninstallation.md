@@ -16,8 +16,10 @@ If the correct folders within BodySlide have been detected, a ConfigBSCG.xml fil
 This file can be manually edited as long as the format is kept.
 
 # Un-Installation
-Remove using the normal methods of mod manager
+Remove using the normal methods of mod manager.
+
 Things that need to be removed manually:
-* ConfigBSCG.xml file beside the executeable
-* SliderSets and SliderGroups BSCGbackup folders
-* MasterListX.xml files that have been generated (Though you might want to keep these)
+
+* **ConfigBSCG.xml** file beside the executeable
+* SliderSets and SliderGroups **BSCGbackup** folders
+* **MasterListX.xml** files that have been generated in the SliderGroups Folder (Though you might want to keep these)
