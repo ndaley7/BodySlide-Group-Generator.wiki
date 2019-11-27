@@ -1,4 +1,5 @@
 * [Home](https://github.com/ndaley7/BodySlide-Group-Generator/wiki)
+* [How It Works](https://github.com/ndaley7/BodySlide-Group-Generator/wiki/How-it-Works)
 * [Installation and Config](https://github.com/ndaley7/BodySlide-Group-Generator/wiki/Installation)
 * [Usage](https://github.com/ndaley7/BodySlide-Group-Generator/wiki/Installation)
 * [Releases](https://github.com/ndaley7/BodySlide-Group-Generator/wiki/Releases)
