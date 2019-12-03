@@ -6,7 +6,19 @@ After generating a list of already grouped outfits from the SliderGroups folders
 # Detailed Order of Operations
 1. Check for ConfigBSCG.xml
    1. Create ConfigBSCG.xml if non-existant
-1. Item 2
-1. Item 3
-   1. Item 3a
+1. Backup both SliderGroups and SliderSets folders in the subfolder BackupBSCG located in each one
+   1. This is done in case a strange character not inside of the latin-1 encoding type interrupts parsing.
+1. Compile List of Grouped Outfits from the SliderGroups Folder
+1. Compile List of Installed Outfits from the SliderSet
+1. Compare difference between the lists to get a list of Ungrouped Outfits
+1. Sort Alphabetically
+1. Check for Previous MasterListX.xml files
+   1. If MasterListX.xml file(s) exist:
+      1. Create Additional MasterList file ?(y/n)
+         1. Yes: New Groups will be put on MasterListX+1.xml
+         1. No:  Old MasterList Files will be deleted and a new single file will be started
+1. Automatically Name based on name of SliderSet file? (y/n)
+   1. Yes: Skip to
+   1. No: Continue
+1. 
    1. Item 3b
