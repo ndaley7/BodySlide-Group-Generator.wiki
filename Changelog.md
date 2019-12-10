@@ -1,13 +1,19 @@
-# 1.3.0
+# 1.4.X
+# 1.3.X
+## 1.3.1
 * BSCG: added in the logging functionality to allow remote troubleshooting
 * BSCG: added in the option for Coarse Autogrouping (The same as selecting First Option for every group in terminal)
 
-# 1.2.0
+## 1.3.2
+* BSCG: Added in a size check and auto file revert if a sliderSet/SliderGroup changes sizes after parsing. (Normally a symptom of an encoding issue or a strange character in the file stopping parsing midway)
+* BSCG: Added Termination dialog when no ungrouped outfits are detected.
 
-# 1.1.0
+# 1.2.X
+
+# 1.1.X
 
 
-# 1.0.0
+# 1.0.X
 
 
 #0.9.0 ALPHA
